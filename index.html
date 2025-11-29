@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hena by Vani | Mehndi & Makeup Studio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<!-- MAIN CSS (PART 2 Will Contain Full CSS) -->
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/7904623068" class="whatsapp-btn">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav>
+  <h2>Hena by Vani</h2>
+
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#feedback">Reviews</a></li>
+    <li><a href="#reels">Reels</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <i class="fa-solid fa-bars menu-btn" onclick="toggleMenu()"></i>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#feedback">Reviews</a>
+  <a href="#reels">Reels</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ==================== HEADER ==================== -->
+
+<style>
+  .header-slider {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+  }
+
+  .slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slide 18s infinite ease-in-out;
+  }
+
+  .slides .slide {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .slides .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Dark overlay */
+  .slides .slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 1;
+  }
+
+  /* Auto sliding */
+  @keyframes slide {
+    0%   { transform: translateX(0); }
+    30%  { transform: translateX(0); }
+
+    33%  { transform: translateX(-100%); }
+    63%  { transform: translateX(-100%); }
+
+    66%  { transform: translateX(-200%); }
+    96%  { transform: translateX(-200%); }
+
+    100% { transform: translateX(0); }
+  }
+
+  /* Text Content */
+  .header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 5;
+    width: 90%;
+  }
+
+  .header-content h1 {
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .header-content span {
+    color: #ffb52c;
+  }
+
+  .header-content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .header-content .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #0d7a3e;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+  }
+</style>
+
+<header class="header-slider">
+
+  <div class="slides">
+
+    <!-- ⭐ SLIDE 1 — YOUR IMAGE -->
+    <div class="slide">
+      <img src="assets/img/headerbg.webp" alt="">
+    </div>
+
+    <!-- ⭐ SLIDE 2 — YOUR IMAGE -->
+    <div class="slide">
+      <img src="assets/img/mehndi2.jpg" alt="">
+    </div>
+
+    <!-- ⭐ SLIDE 3 — YOUR IMAGE -->
+    <div class="slide">
+      <img src="assets/img/mehndi3.jpg" alt="">
+    </div>
+
+  </div>
+
+  <div class="header-content">
+    <h1>Mehndi, Saree Pleating & <span>Bridal Makeup</span></h1>
+    <p>Your Complete Bridal Styling in One Place</p>
+    <a class="btn" href="#contact">Book Now</a>
+  </div>
+
+</header>
+
+
+
+<!--<header>
+  <div class="header-content">
+    <h1>Mehndi & <span>Makeup</span> For Your Special Day</h1>
+    <p>Professional Mehndi & Luxury Bridal Makeup</p>
+    <a class="btn" href="#contact">Book Now</a>
+  </div>
+</header>  -->
+
+<!-- ==================== SERVICES ==================== -->
+<section id="services">
+  <div class="title"><h2>Our <span>Services</span></h2></div>
+
+  <div class="services">
+    <div class="card">
+      <img src="assets/img/mehndi5.jpg" alt="">
+      <h3>Bridal Mehndi</h3>
+      <button onclick="sendDesign('Bridal Mehndi')">Enquire</button>
+    </div>
+
+    <div class="card">
+      <img src="assets/img/mehndi2.jpg" alt="">
+      <h3>Arabic Mehndi</h3>
+      <button onclick="sendDesign('Arabic Mehndi')">Enquire</button>
+    </div>
+
+    <div class="card">
+      <img src="assets/img/bride2.jpg" alt="">
+      <h3>Bridal Makeup</h3>
+      <button onclick="sendDesign('Bridal Makeup')">Enquire</button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GALLERY ==================== -->
+<section id="gallery">
+  <div class="title"><h2>Our <span>Work</span></h2></div>
+
+  <div class="work-gallery">
+    <div class="work-card"><img src="assets/img/mehndi1.jpg"></div>
+    <div class="work-card"><img src="assets/img/mehndi2.jpg"></div>
+    <div class="work-card"><img src="assets/img/mehndi3.jpg"></div>
+    <div class="work-card"><img src="assets/img/bride1.jpg"></div>
+    <div class="work-card"><img src="assets/img/bride2.jpg"></div>
+    <div class="work-card"><img src="assets/img/mehndi4.jpg"></div>
+  </div>
+</section>
+
+<!-- ==================== REVIEWS ==================== -->
+<section id="feedback">
+  <div class="title"><h2>Customer <span>Reviews</span></h2></div>
+
+  <div class="review-container">
+    <div class="review-card">
+      <div class="review-top">
+        <img src="https://i.ibb.co/MP0tFRw/girl1.jpg"/>
+        <div><h4>Priya</h4><span>★★★★★</span></div>
+      </div>
+      <p>Amazing bridal mehndi work!</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-top">
+        <img src="https://i.ibb.co/d5G82C4/girl2.jpg"/>
+        <div><h4>Aishwarya</h4><span>★★★★★</span></div>
+      </div>
+      <p>Makeup flawless & long lasting.</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-top">
+        <img src="https://i.ibb.co/0y7L50M/girl3.jpg"/>
+        <div><h4>Janani</h4><span>★★★★★</span></div>
+      </div>
+      <p>Very professional and talented!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== REELS ==================== -->
+<section id="reels">
+  <div class="title"><h2>Our <span>Reels</span></h2></div>
+
+  <div class="reels-wrapper">
+
+
+
+    <!-- Scrollable Reel Container -->
+    <div class="reels-scroll" id="reelScroll">
+
+      <div class="reel-card">
+        <video autoplay muted loop playsinline>
+          <source src="assets/videos/reels1.mp4">
+        </video>
+      </div>
+
+      <div class="reel-card">
+        <video autoplay muted loop playsinline>
+          <source src="assets/videos/reels1.mp4">
+        </video>
+      </div>
+
+      <div class="reel-card">
+        <video autoplay muted loop playsinline>
+          <source src="assets/videos/reels1.mp4">
+        </video>
+      </div>
+
+      <!-- You can add unlimited reels below -->
+      <div class="reel-card">
+        <video autoplay muted loop playsinline>
+          <source src="assets/videos/reels1.mp4">
+        </video>
+      </div>
+
+    </div>
+
+
+
+  </div>
+</section>
+
+
+<!-- ==================== BOOKING (OPTION C) ==================== -->
+<section id="contact">
+  <div class="title"><h2>Book <span>Appointment</span></h2></div>
+
+  <div class="booking-container">
+
+    <!-- LEFT BACKGROUND IMAGE -->
+    <div class="booking-bg">
+	<img src="assets/img/mehndi2.jpg" alt="Mehndi Image" width="100%">
+	</div>
+
+    <!-- RIGHT GLASS FORM -->
+    <form class="booking-form glass-form" onsubmit="return sendMessage();">
+      <h3>Get in Touch</h3>
+      <p>We will contact you immediately!</p>
+
+      <div class="input-group">
+        <label>Your Name</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" required>
+      </div>
+
+      <div class="input-group">
+        <label>Message</label>
+        <textarea id="msg" rows="4"></textarea>
+      </div>
+
+      <button class="submit-btn">
+        Send to WhatsApp <i class="fab fa-whatsapp"></i>
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <h3>Hena by Vani</h3>
+  <p>Mehndi | Makeup | Bridal</p>
+
+  <!-- Social Icons -->
+  <div class="footer-social">
+    <a href="https://www.instagram.com/vanitha_refancil?igsh=dXQ3cHBhaXBuM2li" target="_blank" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://facebook.com" target="_blank" title="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://youtube.com" target="_blank" title="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://wa.me/7904623068" target="_blank" title="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <p>© 2025 All Rights Reserved</p>
+</footer>
+
+
+
+<!-- JS FILE -->
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+</body>
+
+<script>
+// MOBILE MENU
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("show");
+}
+
+// SEND BOOKING FORM TO WHATSAPP
+function sendMessage(){
+  let n = document.getElementById("name").value;
+  let p = document.getElementById("phone").value;
+  let m = document.getElementById("msg").value;
+
+  let url = `https://wa.me/7904623068?text=Name: ${n}%0APhone: ${p}%0AMessage: ${m}`;
+  window.open(url, "_blank");
+
+  return false;
+}
+
+// SERVICE ENQUIRY
+function sendDesign(service){
+  let url = `https://wa.me/7904623068?text=Hi, I want price for ${service}`;
+  window.open(url, "_blank");
+}
+
+</script>
+</html>
